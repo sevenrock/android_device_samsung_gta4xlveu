@@ -162,6 +162,8 @@ PRODUCT_PACKAGES += \
     android.hardware.keymaster@4.0-service.samsung \
     android.hardware.keymaster@4.1.vendor
 
+$(call soong_config_set,samsungVars,target_keymaster4_library,//vendor/samsung/gta4xlveu:libskeymaster4device)
+
 # Libcurl
 PRODUCT_PACKAGES += \
     libcurl.vendor
@@ -314,6 +316,7 @@ PRODUCT_SHIPPING_API_LEVEL := 30
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH) \
+    hardware/samsung \
     vendor/samsung/gta4xlveu \
     hardware/google/pixel/power-libperfmgr \
     hardware/google/interfaces
